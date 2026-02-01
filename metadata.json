@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Miner TON",
+  "description": "A high-performance crypto mining mini-game integrated with TON Wallet and AI-driven market insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
